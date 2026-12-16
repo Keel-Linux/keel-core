@@ -1,3 +1,14 @@
+keel-core-19.0 (18) keel; urgency=medium
+
+  * A new build with keel 0.23.173 (decision 0104: a replica of a MariaDB
+    pair is seeded by a physical copy that the holder makes). The pool is
+    stable-11: the pool of the image round of 2026-12-08 (stable-10) with
+    keel 0.23.173 and mariadb-backup 11.8.9. Keel Nextcloud and Keel
+    OpenCloud are built on this core layer, and this template is the
+    witness of their cloud passes. No file of this repository changed.
+
+ -- KeelLinux maintainers <admin@keellinux.org>  Wed, 16 Dec 2026 14:30:00 +0000
+
 keel-core-19.0 (17) keel; urgency=medium
 
   * A new build with the Keel packages of the image round of 2026-12-08
