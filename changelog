@@ -1,3 +1,15 @@
+keel-core-19.0 (19) keel; urgency=medium
+
+  * A new build with keel 0.23.177 of the suite trixie of the Keel archive
+    (apt PR 167): keel issue 452 (the first seed of a new MariaDB pair
+    takes the physical copy when the copy names no GTID position), the
+    installer questions of decision 0106, the static users of keel issue
+    455 and the mail relay of decision 0092; with inithooks 2.3.6+keel44
+    and confconsole 2.2.3+keel33. The pool is the pool of the release
+    round, made from trixie. No file of this repository changed.
+
+ -- KeelLinux maintainers <admin@keellinux.org>  Thu, 17 Dec 2026 04:00:00 +0000
+
 keel-core-19.0 (18) keel; urgency=medium
 
   * A new build with keel 0.23.173 (decision 0104: a replica of a MariaDB
